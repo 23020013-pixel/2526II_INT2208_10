@@ -1,0 +1,14 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# IDE (VS Code, Eclipse, IntelliJ)
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+.idea/
